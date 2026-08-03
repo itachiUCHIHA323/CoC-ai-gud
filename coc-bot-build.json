@@ -1,0 +1,7 @@
+{
+  "release_version": "2026.4.11.8",
+  "fulfillment_base_url": "https://fulfillment.raboys-bot.shop",
+  "fulfillment_spki_pins": "zGaZlCJJeumrPO3JFi/Vd7ob0jQPYMtEdwO5l/c3iic=",
+  "update_feed_url": "https://github.com/Raboy-13/raboys-bot-releases/releases/download/latest/update.json",
+  "update_feed_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvzTZUBfPSCCp9LPkYe81\nokKXAs0GCXXjbEZUPVyZ3aO86JO1MtWoi6ghkwT73NeyRxdJtetquqtGl06AAuoL\nJQ7Eufq/9uFWa+krWPgE5Astxe1rSD3d46idQsdzxkk/LDM5wtZ7QksHBxqMm+/V\niwUEnLzaG6bJJaO+gaGqa0HInkj7liKeZyC9mrUFHwrgcOGoSQmCan5gUqdfBikd\nz/AOd/jorH07Jw3Eg/d2dW9FFO0TyLXXESKTwZ+9WWJ1+6HLlxaubgFIIq+KA8LN\npEOn3UE3BcDluy+0efs0y2qcXUe8EtG4BEa+mUiIQSppYS2teQ80WCw6mr6VwCoe\nlQIDAQAB\n-----END PUBLIC KEY-----"
+}
