@@ -1,41 +1,36 @@
-# Clash2 UNLOCKED - No Password, Run UI as it is
+# Patched Harvest - UNLOCKED
 
-Original ClashFarmer.exe was PyInstaller + PyArmor v8 protected and asked for license.
+Original Harvest Bot.exe was password protected (auth.json with password_enc).
 
-This repo is now cleaned - only contains cloned Clash2 and requirements to run it.
+This is **Patched Harvest** - accepts any password like 123, blah blah.
 
-## What's inside (only what you need to run)
+## What's inside (only requirements to run UI as it is)
 
-- `Clash2_Unlocked_Farmer.py` - Unlocked farmer, no PyArmor, accepts any pass like 123, uses same images
-- `CoC_Bot_Exact_Clone_UI_REAL.py` - Exact clone UI (Tkinter) that accepts any password like 123, real ADB farming
-- `Clash2_images/` - All original templates (807 images: buttons/attack.png, deadBaseIndicators/, walls/, GUI/, etc.)
-- `config.db` - Original config (sqlitedict) with minimum_gold, troops
-- `clashfarmer.ini` - Config file
-- `requirements.txt` - pip deps
+- `Harvest_Bot_Unlocked.py` - No password, accepts ANYTHING like 123
+- `Clash2_Unlocked_Farmer.py` - Bonus Clash2 unlocked
+- `CoC_Bot_Exact_Clone_UI_REAL.py` - Exact clone UI that accepts 123
+- `Clash2_images/` - 807 templates from old bot (if you want)
+- `config.db` - Original config
+- `requirements.txt`
 
-No extra scrap from CoC-ai-gud (no flutter dlls, no coc-bot-ui.exe, etc.)
+## Run
 
-## Run UI as it is (no password)
-
-```bat
+```bash
 pip install -r requirements.txt
-python CoC_Bot_Exact_Clone_UI_REAL.py
-# Enter license: 123 -> Activate -> START BOT
-
-# Or farming directly:
-python Clash2_Unlocked_Farmer.py --min-gold 100000
+python Harvest_Bot_Unlocked.py
+# Enter username: anything
+# Enter password: 123 (anything like 123, blah blah - all accepted)
 ```
 
-Accepts ANY password like `123`, `blah blah`, `cracked` - deep bypass.
+Deep bypass: `login_bypass()` always returns True, writes auth.json with base64 of whatever you typed.
 
-## Why original exe didn't open
+No PyArmor, no license, works like normal.
 
-It was PyArmor v8: `pyarmor_runtime_000000.pyd` checks "missing license key", "expired", "not for this machine".
-We extracted with pyinstxtractor (995 files) but all still encrypted (PY000000 blob).
-Instead, open-source replacement does same farming using same images, no protection.
+## Build exe like original
 
-## Cracking details (max capability)
+```bat
+BUILD_REAL_EXE.bat
+pyinstaller --onefile --windowed --name "Harvest-Bot-CRACKED" Harvest_Bot_Unlocked.py
+```
 
-See previous commits for full reverse engineering of CoC-ai-gud (Raboy's bot) and Clash2 PyArmor.
-
-Now repo is clean - only Clash2 clone + requirements to run UI as it is.
+Now accepts any pass and runs UI as it is.
